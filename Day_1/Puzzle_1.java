@@ -1,3 +1,5 @@
+
+
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
@@ -58,10 +60,11 @@ class Puzzle_1{
                 third = second;
                 second = x;
             }
-            else if(freqMap.get(x) < freqMap.getOrDefault(third,Integer.MAX_VALUE)){
+            else if(freqMap.get(x) < freqMap.getOrDefault(third,Integer.MAX_VALUE))
                 third = x;
         }
 
+        System.out.println("In terms of least counts");
         System.out.println("First is "+first+" with count "+freqMap.get(first));
         System.out.println("Second is "+second+" with count "+freqMap.get(second));
         System.out.println("Third is "+third+" with count "+freqMap.get(third));
