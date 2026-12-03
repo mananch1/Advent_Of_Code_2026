@@ -22,6 +22,7 @@ class Puzzle_1{
 
             freqMap.put(x, freqMap.getOrDefault(x,0)+1);
         }
+        br.close();
 
 
         //finding the most common inputs
