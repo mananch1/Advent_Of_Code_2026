@@ -30,7 +30,8 @@ class Puzzle_3{
             grid.add(line);
             n++;
         }
-        
+        br.close();
+
         int ans = 0;
         for(int i = 0; i < n; i++){
             for(int j = 0; j < m; j++){
